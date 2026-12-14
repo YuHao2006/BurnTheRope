@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" sodipodi:docname="46.svg" inkscape:version="0.48.0 r9654"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview27" bordercolor="#666666" inkscape:cx="160" inkscape:cy="240" objecttolerance="10" inkscape:zoom="2.7085177" pagecolor="#ffffff" guidetolerance="10" showgrid="false" borderopacity="1" gridtolerance="10" inkscape:window-maximized="0" inkscape:window-width="1024" inkscape:current-layer="Layer_1" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-height="765" inkscape:window-x="0" inkscape:window-y="5">
+	</sodipodi:namedview>
+<path id="Bug1_Bug2_1" fill="none" stroke="#000000" d="M127.312,84.838l117.5,7.5c0,0,0.199,2.305,0.207,6.533
+	c0.051,29.6-3.142,194.736-157.355,282.236C87.664,381.107,8.21,264.838,127.312,84.838z"/>
+<path id="path4" fill="none" stroke="#000000" d="M245.02,92.338l10.146,40.771c0,0,5.891,21.064,0,47.04
+	s-32.5,196.234-167.5,200.96"/>
+<line id="line6" fill="none" stroke="#0000FF" x1="113.167" y1="153.939" x2="218.445" y2="160.893"/>
+<line id="line8" fill="none" stroke="#0000FF" x1="100.789" y1="184.645" x2="210.273" y2="191.523"/>
+<line id="line10" fill="none" stroke="#FF0000" x1="88.74" y1="232.338" x2="190.789" y2="238.9"/>
+<line id="line12" fill="none" stroke="#FF0000" x1="85.598" y1="267.133" x2="168.977" y2="272.758"/>
+<polyline id="polyline14" fill="none" stroke="#000000" points="139.812,107.338 149.539,136.088 142.741,155.893 "/>
+<line id="line16" fill="none" stroke="#000000" x1="133.308" y1="187.096" x2="117.966" y2="233.921"/>
+<line id="line18" fill="none" stroke="#000000" x1="149.539" y1="136.088" x2="222.173" y2="140.239"/>
+<path id="path20" fill="none" stroke="#000000" d="M110.769,268.375c0,0-10.98,33.322-14.354,71.463"/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="201.66" cy="269.208" rx="11.477" ry="20.303"/>
+<ellipse id="Spider_Bug2_1_" fill="#FFFF00" stroke="#000000" cx="61.705" cy="287.436" rx="11.477" ry="20.303"/>
+<path id="Bug3_1" inkscape:label="#Bug3_1_1_" fill="none" stroke="#000000" d="M210.273,191.523
+	c1.574-4.875,3.056-9.885,4.432-15.035c5.178-19.381,8.875-40.723,10.459-64.15l-85.352-5c0,0-17.373,23.174-32.456,59.896
+	c-2.246,5.467-4.44,11.235-6.52,17.271"/>
+<path id="path111" inkscape:label="#Bug3_1" fill="none" stroke="#000000" d="M100.836,184.505
+	c-14.556,42.253-23.448,97.661-4.422,155.333c0,0,79.322-41.35,113.859-148.315"/>
+<ellipse id="Ant_Bug3" fill="#0000FF" stroke="#000000" cx="213.137" cy="178.6" rx="11.477" ry="20.303"/>
+</svg>

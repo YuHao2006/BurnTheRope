@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./leaderboard.css">
+  <title>Burn the Rope</title>
+  <style>
+    html,body{margin:0;height:100%;overflow:hidden;background:#16100d;color:#f5d5a0}
+    body{display:grid;place-items:center;font:15px system-ui,sans-serif}
+    canvas{display:block;width:min(100vw,calc(100dvh * 2 / 3));height:auto;background:#000;touch-action:none;-webkit-touch-callout:none;user-select:none;outline:0}
+    #status{position:absolute;margin:1rem;text-align:center;pointer-events:none}
+    dialog{width:min(90vw,350px);padding:1.25rem;border:1px solid #97714d;border-radius:14px;background:#2a1e15;color:#f5d5a0;text-align:center}
+    dialog::backdrop{background:#0009}
+    dialog p{margin:0 0 1rem}
+    dialog button{min-height:44px;padding:.5rem 1.25rem;border:0;border-radius:8px;background:#f5d5a0;color:#25180e;font:inherit;font-weight:700}
+    dialog button:disabled{opacity:.55}
+    #save-choice{box-sizing:border-box;width:min(92vw,390px);box-shadow:0 16px 50px #0009}
+    #save-choice h2{margin:0 0 1rem;font-size:21px}
+    #save-choice dl{display:grid;grid-template-columns:auto 1fr;gap:10px;padding:14px;background:#1d130d;border-radius:10px}
+    #save-choice dt{text-align:left}
+    #save-choice dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;color:#fff1cc}
+    #save-choice p{font-size:14px;line-height:1.6}
+    #save-choice button{width:100%;margin-top:8px}
+    #keep-local{background:transparent;color:inherit;border:1px solid #97714d}
+    #save-notice{position:fixed;bottom:8%;max-width:85vw;background:#24170ef5;padding:10px 14px;border-radius:10px;pointer-events:none}
+  </style>
+</head>
+<body>
+  <canvas id="game" width="640" height="960" tabindex="0" aria-label="Burn the Rope"></canvas>
+  <div id="status" role="status">Loading Burn the Rope…</div>
+  <dialog id="motion-prompt" aria-labelledby="motion-message" aria-describedby="portrait-hint">
+    <p id="motion-message">本游戏使用手机体感控制火焰方向。</p>
+    <p id="portrait-hint">开始前，请竖直拿手机，在控制中心开启「竖屏锁定」或关闭「自动旋转」。</p>
+    <button id="motion-start" type="button">开启体感</button>
+  </dialog>
+  <div id="save-notice" role="status" hidden></div>
+  <dialog id="save-choice" lang="zh-CN" aria-labelledby="save-title" aria-describedby="save-note">
+    <h2 id="save-title">云端有更新的存档</h2>
+    <dl>
+      <dt>云端</dt><dd id="cloud-time"></dd>
+      <dt>本机</dt><dd id="local-time"></dd>
+    </dl>
+    <p id="save-note"></p>
+    <button id="use-cloud">同步云存档</button>
+    <button id="keep-local">保留本地</button>
+  </dialog>
+  <dialog id="leaderboard" lang="zh-CN" aria-labelledby="rank-title">
+    <header class="rank-heading">
+      <h2 id="rank-title">主线总分排行榜</h2>
+      <form method="dialog"><button class="rank-close" aria-label="关闭排行榜">×</button></form>
+    </header>
+    <div class="rank-summary">
+      <div id="my-rank" role="status"></div>
+      <div class="rank-local">
+        <span>本机主线总分</span>
+        <strong id="local-rank-score">0</strong>
+      </div>
+    </div>
+    <p id="rank-message" role="status" hidden></p>
+    <div class="rank-table">
+      <div class="rank-columns" aria-hidden="true">
+        <span>名次</span><span>玩家</span><span>总分</span>
+      </div>
+      <ol id="rank-list" aria-label="排行榜前 50 名"></ol>
+      <p id="rank-empty" hidden>还没有玩家上榜</p>
+    </div>
+    <nav id="rank-pages" aria-label="排行榜分页" hidden>
+      <button id="rank-prev" type="button">‹ <span>上一页</span></button>
+      <span id="rank-page-number" aria-live="polite"></span>
+      <button id="rank-next" type="button"><span>下一页</span> ›</button>
+    </nav>
+    <section id="leave-rank-confirmation" hidden>
+      <p>确认下榜？B 站会清除你在这个榜的成绩，你的游戏存档会保留。</p>
+      <div id="leave-rank-actions">
+        <button id="confirm-leave-rank" type="button">确认下榜</button>
+        <button id="cancel-leave-rank" type="button">取消</button>
+      </div>
+    </section>
+    <div id="rank-actions">
+      <button id="submit-rank" type="button">提交我的成绩</button>
+      <button id="leave-rank" type="button" hidden>主动下榜</button>
+      <button id="refresh-rank" type="button">刷新</button>
+    </div>
+  </dialog>
+  <script async src="https://s1.hdslb.com/bfs/seed/toy/app/sdk/toy-sdk.js"></script>
+  <script type="module" src="./boot.js"></script>
+</body>
+</html>

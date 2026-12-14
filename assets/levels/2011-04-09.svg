@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="svg2" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:cc="http://creativecommons.org/ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" inkscape:version="0.48.0 r9654" sodipodi:docname="32.svg"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview45" inkscape:pageshadow="2" inkscape:pageopacity="0" inkscape:window-height="866" inkscape:window-width="1038" inkscape:window-x="0" inkscape:current-layer="svg2" inkscape:window-y="5" inkscape:cy="176.34306" bordercolor="#666666" showgrid="false" inkscape:cx="186.28196" inkscape:zoom="2.1916667" objecttolerance="10" gridtolerance="10" borderopacity="1" guidetolerance="10" pagecolor="#ffffff" inkscape:window-maximized="0">
+	</sodipodi:namedview>
+<line id="line19" fill="none" stroke="#000000" x1="49.147" y1="126.241" x2="169.628" y2="197.77"/>
+<line id="line21" fill="none" stroke="#000000" x1="184.763" y1="196.167" x2="273.881" y2="85.895"/>
+<path id="Bug3_1" inkscape:label="#path11" fill="none" stroke="#000000" d="M169.628,197.77c1.99,12.925,3.98,25.85,5.97,38.774
+	c3.665,23.811,15.574,102.041,16.732,114.516c1.337,10.273-3.664,14.106-7.33,17.606"/>
+<path id="path29" fill="none" stroke="#000000" d="M184.763,196.167c0,0,20.413,145.028,21.992,152.847S212.833,363.333,219.5,364"
+	/>
+<path id="path31" fill="none" stroke="#0000FF" d="M128.915,125.488c-28.073,6.654-47.25,16.088-46.467,20.726
+	c1.082,6.404,39.442,5.262,85.679-2.551c46.234-7.817,81.389-19.18,80.302-25.586c-0.762-4.512-21.045-7.825-48.098-5.202"/>
+<path id="path33" fill="none" stroke="#000000" d="M205.457,349.148"/>
+<path id="path35" fill="none" stroke="#000000" d="M192.33,351.06"/>
+<path id="path37" fill="none" stroke="#000000" d="M206.755,349.014c37.709-4.332,67.534,2.212,69.326,15.077
+	c1.876,13.464-29.053,28.897-69.078,34.474c-40.029,5.578-73.996-0.814-75.872-14.275c-1.751-12.563,25.071-26.847,61.199-33.229"/>
+<path id="path39" fill="none" stroke="#00FF00" d="M197.58,179.113c-8.064,6.808-19.065,7.683-25.992,1.578"/>
+<path id="path41" fill="none" stroke="#00FF00" d="M171.588,180.69c-7.765-6.844-7.471-19.867,0.657-29.088
+	c8.122-9.222,21.004-11.149,28.776-4.307c7.764,6.844,7.469,19.868-0.659,29.09c-0.876,0.994-1.81,1.902-2.782,2.726"/>
+<path id="path43" fill="none" stroke="#00FF00" d="M189.837,143.086c0,0-5.798,1.91-4.994,6.776
+	c0.802,4.865,9.659,11.991,17.545,5.833c2.936-2.293,0.612-6.307,0.612-6.307"/>
+<path id="path45" fill="none" stroke="#000000" d="M170.989,179.835c-3.422,4.252-6.854,8.506-10.28,12.759"/>
+<path id="path47" fill="none" stroke="#000000" d="M198.533,145.501"/>
+<line id="line49" fill="none" stroke="#000000" x1="250.738" y1="82.654" x2="194.148" y2="149.125"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M258.155,95.232c-19.948,8.665-54.854,18.158-95.126,25.164
+	c-38.549,6.707-73.24,9.607-95.172,8.599"/>
+<path fill="none" stroke="#000000" d="M67.857,128.995c-14.551-0.669-23.486-3.059-24.206-7.201
+	c-1.807-10.384,48.712-27.846,112.835-39.001c64.124-11.155,117.57-11.781,119.377-1.397c0.673,3.862-5.895,8.704-17.709,13.836"/>
+<ellipse id="Ant_Bug2" inkscape:label="#Ant_Bug1_1_" transform="matrix(0.952 -0.3061 0.3061 0.952 -31.1003 53.0431)" fill="#0000FF" stroke="#000000" cx="153.587" cy="125.69" rx="10.821" ry="19.139">
+</ellipse>
+<ellipse id="Ant_Bug3" inkscape:label="#Ant_Bug1_1_" transform="matrix(0.952 -0.3061 0.3061 0.952 -77.7259 68.5037)" fill="#00FF00" stroke="#000000" cx="179.583" cy="282.106" rx="10.821" ry="19.138">
+</ellipse>
+</svg>

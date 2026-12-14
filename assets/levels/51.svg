@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="Bug3_1" fill="none" stroke="#000000" d="M73.377,195.883c0,0,12.902-17.261,31.969-20.142v51.436
+	c0,0,37.807-40.257,141.277-40.257"/>
+<path fill="none" stroke="#00FF00" d="M119.526,373.229c0-29.474,24.035-57.583,44.437-57.694"/>
+<path fill="none" stroke="#00FF00" d="M153.295,119.627c0,15.753-12.771,28.525-28.522,28.525
+	c-15.755,0-28.527-12.772-28.527-28.525c0-15.751,12.771-28.522,28.527-28.522C140.524,91.105,153.295,103.877,153.295,119.627z"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M73.377,119.626c0-27.45,22.254-49.704,49.709-49.704
+	c27.451,0,49.706,22.256,49.706,49.704"/>
+<line fill="none" stroke="#000000" x1="73.377" y1="373.229" x2="246.623" y2="373.229"/>
+<path id="Bug4_1" fill="none" stroke="#000000" d="M172.793,119.626v19.427l73.83-72.711v306.887"/>
+<path id="Bug5_1" fill="none" stroke="#000000" d="M195.751,283.345v-37.452c0,0-106.954,0-122.375,127.336V223.948V119.629"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M227.939,315.534c0,17.778-14.412,32.19-32.188,32.19
+	c-17.781,0-32.193-14.411-32.193-32.19c0-17.781,14.41-32.189,32.193-32.189C213.527,283.345,227.939,297.759,227.939,315.534z"/>
+<line fill="none" stroke="#000000" x1="195.751" y1="373.229" x2="195.751" y2="347.726"/>
+<ellipse id="Spider_Bug1" fill="#FFFF00" stroke="#000000" cx="134.564" cy="69.923" rx="18.213" ry="10.298"/>
+<ellipse id="Ant_Bug2" fill="#00FF00" stroke="#000000" cx="209.709" cy="287.645" rx="18.214" ry="10.297"/>
+<ellipse id="Waterbug_Bug3" fill="#FF00FF" stroke="#000000" cx="191.495" cy="190.446" rx="18.213" ry="10.297"/>
+<ellipse id="Explodabug_Bug4" stroke="#000000" cx="246.624" cy="283.345" rx="18.213" ry="10.298"/>
+<ellipse id="Explodabug_Bug5" stroke="#000000" cx="73.377" cy="224.308" rx="18.213" ry="10.297"/>
+</svg>

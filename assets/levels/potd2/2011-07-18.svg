@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<circle id="Bug4_1" fill="none" stroke="#000000" stroke-width="7" cx="161.998" cy="180.836" r="42.466"/>
+<line fill="none" stroke="#000000" stroke-width="7" x1="204.463" y1="180.836" x2="270.599" y2="180.836"/>
+<line fill="none" stroke="#000000" stroke-width="7" x1="270.599" y1="180.836" x2="298.445" y2="202.069"/>
+<line fill="none" stroke="#000000" stroke-width="7" x1="270.599" y1="180.836" x2="298.445" y2="151.25"/>
+<line fill="none" stroke="#000000" stroke-width="7" x1="239.62" y1="180.836" x2="227.089" y2="138.37"/>
+<line fill="none" stroke="#000000" stroke-width="7" x1="235.791" y1="180.836" x2="187.658" y2="121.059"/>
+<path id="Bug1_1" fill="none" stroke="#000000" stroke-width="7" d="M230.391,149.562c-11.655-26.159-82.665-35.209-98.676-60.271"
+	/>
+<path id="Bug2_1" fill="none" stroke="#FF0000" stroke-width="7" d="M70.454,39.168c16.728-1.295,42.813,12.879,61.261,50.123
+	c-25.758,46.295-55.203,50.604-70.312,44.902c-13.46-5.08-20.885-32.371,9.05-44.902C35.645,70.495,54.538,40.401,70.454,39.168z"/>
+<path id="Bug3_1" fill="none" stroke="#FF0000" stroke-width="7" d="M58.154,289.309c7.252-0.563,18.559,5.583,26.556,21.727
+	c-11.166,20.068-23.929,21.936-30.479,19.464c-5.834-2.202-9.052-14.031,3.923-19.464C43.065,302.887,51.255,289.843,58.154,289.309
+	z"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M67.346,261.643c-9.658,10.82-19.947,10.808-25.266,8.8
+	c-5.835-2.202-9.053-14.031,3.923-19.465c-15.088-8.147-6.899-21.192,0-21.727c7.251-0.562,19.875,6.899,27.872,23.044"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M74.226,251.942c5.873-0.561,17.119,5.583,23.594,21.729
+	c-9.042,20.068-21.467,22.667-26.771,20.194c-4.725-2.202-7.332-14.764,3.177-20.194C62.007,265.523,68.639,252.477,74.226,251.942z
+	"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M74.979,333.643c20.101,20.102,35.156-9.223,26.404-25.201"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M96.559,309.625c22.973-3.133,26.454-36.026,6.961-50.296"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M106.736,262.045c3.572-3.412,8.293-32.629-5.902-41.865"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M99.344,228.001c6.613-14.097-9.746-32.72-22.112-21.194"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M79.503,214.949c0-16.708-25.161-23.67-25.161,0.978"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M59.489,217.733c-23.669-11.834-37.767,28.716-22.179,40.862"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M33.08,253.39c-8.921,5.417-12.402,21.603-0.567,28.563
+	c-13.749,6.265-12.878,25.934-3.132,28.717c-13.575,10.791-8.354,33.067,6.962,33.067c0,16.708,16.881,21.232,26.105,6.266"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M56.29,356.511c15.729,10.722,29.172,0.578,30.718-16.645"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M107.02,227.355c1.447-3.634,3.897-6.023,6.676-6.023
+	c4.446,0,8.05,6.117,8.05,13.663c0,7.544-3.604,13.662-8.05,13.662c-1.112,0-2.171-0.383-3.134-1.074"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M117.5,222.957c0.418-5.277,2.524-9.29,5.059-9.29
+	c2.836,0,5.134,5.025,5.134,11.222c0,6.197-3.145,11.22-5.981,11.22"/>
+<path fill="none" stroke="#7F7FFF" stroke-width="7" d="M125.891,216.357c0.297-4.222,1.966-7.453,3.98-7.453
+	c2.224,0,4.027,3.939,4.027,8.8s-1.803,8.8-4.027,8.8c-0.834,0-1.609-0.553-2.252-1.503"/>
+<ellipse id="Ant_Bug1_1_" fill="#FF0000" stroke="#000000" cx="167.355" cy="109.581" rx="20.303" ry="11.479"/>
+<ellipse id="Lightningbug_Bug2" fill="#00FFFF" stroke="#000000" cx="112.554" cy="58.715" rx="20.303" ry="11.479"/>
+<ellipse id="Lightningbug_Bug3" fill="#00FFFF" stroke="#000000" cx="58.277" cy="311.739" rx="20.303" ry="11.479"/>
+<ellipse id="Ant_Bug4" fill="#7F7FFF" stroke="#000000" cx="166.183" cy="223.303" rx="20.303" ry="11.479"/>
+</svg>

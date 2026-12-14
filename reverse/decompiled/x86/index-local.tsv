@@ -1,0 +1,2 @@
+elf_address	ghidra_address	name	file	first_line	status
+0x0024afc0	0025afc0	FUN_0025afc0	local_buffer_io.c	3	ok

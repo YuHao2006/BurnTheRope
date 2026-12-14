@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<circle fill="none" stroke="#FF0000" cx="160" cy="226.049" r="103.762"/>
+<line id="Bug1_1" fill="none" stroke="#000000" x1="160" y1="40.655" x2="160" y2="122.747"/>
+<line fill="none" stroke="#000000" x1="263.762" y1="226.05" x2="160" y2="226.05"/>
+<circle id="Bug5_Bug6_1" fill="none" stroke="#000000" cx="160" cy="226.05" r="55.388"/>
+<circle id="Bug4_1" fill="none" stroke="#0000FF" cx="160" cy="379.316" r="32.696"/>
+<circle id="Bug2_1" fill="none" stroke="#FF0000" cx="160" cy="73.352" r="32.696"/>
+<line id="Bug3_1" fill="none" stroke="#000000" x1="160" y1="329.813" x2="160" y2="412.015"/>
+<line fill="none" stroke="#FF0000" x1="160" y1="122.747" x2="160" y2="329.523"/>
+<line fill="none" stroke="#000000" x1="160" y1="329.813" x2="56.238" y2="226.05"/>
+<line fill="none" stroke="#000000" x1="263.762" y1="226.05" x2="160" y2="329.813"/>
+<line fill="none" stroke="#000000" x1="160" y1="122.287" x2="263.762" y2="226.05"/>
+<line fill="none" stroke="#000000" x1="56.238" y1="226.05" x2="160" y2="122.287"/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="160" cy="81.701" rx="11.477" ry="20.303"/>
+<ellipse id="Explodabug_Bug2" stroke="#000000" cx="124.782" cy="74.966" rx="11.478" ry="20.303"/>
+<ellipse id="Ant_Bug3" fill="#0000FF" stroke="#000000" cx="160" cy="382.486" rx="11.477" ry="20.304"/>
+</svg>

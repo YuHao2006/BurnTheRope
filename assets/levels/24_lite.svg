@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_2" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" inkscape:version="0.48.0 r9654" sodipodi:docname="FP_48.svg"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="Bug4_1" fill="none" stroke="#FF0000" stroke-width="7" d="M218.809,202c-21.037,21.036-56.565,19.544-79.439-3.327"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M218.809,202c0,29.749-26.178,53.822-58.523,53.822"/>
+<path id="_x3C_Path_x3E__1_" fill="none" stroke="#00FF00" stroke-width="7" d="M137.264,113.313
+	c1.66,5.769-2.742,12.098-9.831,14.138c-7.089,2.038-14.181-0.985-15.839-6.754c-1.658-5.769,2.743-12.098,9.832-14.137
+	C128.514,104.52,135.604,107.542,137.264,113.313"/>
+<path id="_x3C_Path_x3E_" fill="none" stroke="#00FF00" stroke-width="7" d="M119.837,107.107
+	c-3.938-3.913-4.977-12.698,3.75-15.011c4.271-1.069,8.385-1.008,12.554,1.985c6.5,4.304,7.3,14.76-0.556,16.023"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M216.578,281.438c22.872-22.871,23.264-58.401,2.227-79.437
+	c-29.748,0-53.82-26.176-53.82-58.523"/>
+<path fill="none" stroke="#000000" stroke-width="7" d="M41.191,151.407c15.166-31.62,38.27-3.188,59.814-15.242"/>
+<path fill="none" stroke="#000000" stroke-width="7" d="M36.564,76.579c10.111,39.488,61.872,8.755,65.45,30.682"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M216.578,281.438c-37.492-2.174-121.016-46.729-51.592-137.96"/>
+<path id="Bug1_1" fill="none" stroke="#000000" stroke-width="7" d="M230.73,104.144c25.156-7.274,37.58,35.705,31.215,81.47
+	c-6.363,45.763-5.151,91.829-3.939,143.048c1.213,51.219-16.971,26.365-16.971,2.122c0-24.246-24.457-49.347-24.457-49.347"/>
+<path id="Bug2_1" fill="none" stroke="#000000" stroke-width="7" d="M164.984,143.478c-5.752-4.651-13.77,8.096-33.699,9.33
+	c-27.253,2.046-44.205-32.586-24.984-50.892c13.867-15.895,52.64-14.178,62.868-9.83c7.371,1.375,38.832,19.945,61.563,12.058"/>
+<path id="Bug3_1" fill="none" stroke="#00FF00" stroke-width="7" d="M251.807,358.632c1.174,18.797,5.864,29.186,11.787,36.982
+	c2.436,3.206,21.715,28.688,19.693-71.928c-0.064-27.984-17.08-88.495-6.414-143.128c3.182-50.431-4.46-63.976-6.114-76.415
+	c-21.819-102.919-23.842,3.074-23.842,3.074"/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="256.518" cy="286.346" rx="5.06" ry="12.357"/>
+<ellipse id="Ant_Bug2" fill="#00FF00" stroke="#000000" cx="175.783" cy="94.903" rx="5.06" ry="12.357"/>
+</svg>

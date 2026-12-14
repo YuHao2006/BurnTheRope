@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="svg2" inkscape:version="0.48.0 r9654" sodipodi:docname="FP_4.svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path fill="none" stroke="#FF0000" d="M142.267,230.153H72.052c-6.069,0-10.99-4.92-10.99-10.99V150.78
+	c0-6.069,4.921-10.99,10.99-10.99h70.214"/>
+<path fill="none" stroke="#000000" d="M251.251,230.153h-70.214c-6.07,0-10.99-4.92-10.99-10.99V150.78
+	c0-6.069,4.92-10.99,10.99-10.99h70.214"/>
+<path fill="none" stroke="#000000" d="M61.063,328.451v-68.382c0-6.069,4.92-10.989,10.99-10.989h70.213"/>
+<path fill="none" stroke="#00FF00" d="M262.24,328.451c0,6.07-4.92,10.99-10.989,10.99h-70.215c-6.069,0-10.989-4.92-10.989-10.99
+	v-68.382c0-6.069,4.92-10.989,10.989-10.989h70.215c6.069,0,10.989,4.92,10.989,10.989V328.451z"/>
+<circle fill="none" stroke="#0000FF" cx="161.194" cy="239.616" r="67.467"/>
+<path fill="none" stroke="#000000" d="M107.16,119.642c0-19.654,3.511-29.459,9.426-39.308"/>
+<path fill="none" stroke="#000000" d="M215.011,119.642c0-19.654-3.529-26.807-9.425-39.308"/>
+<line fill="none" stroke="#000000" x1="43.051" y1="239.615" x2="43.051" y2="346.31"/>
+<path fill="none" stroke="#000000" d="M279.947,130.632c0-6.075-4.915-10.99-10.99-10.99"/>
+<line fill="none" stroke="#000000" x1="52.077" y1="356.361" x2="268.957" y2="356.538"/>
+<line fill="none" stroke="#000000" x1="279.946" y1="238.701" x2="279.839" y2="129.1"/>
+<path fill="none" stroke="#000000" d="M43.051,345.548c0,5.977,4.038,10.813,9.026,10.813"/>
+<path fill="none" stroke="#000000" d="M279.947,345.548c0,5.977-6.001,10.99-10.99,10.99"/>
+<line fill="none" stroke="#000000" x1="214.922" y1="119.642" x2="268.957" y2="119.642"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M142.642,339.441l-70.604-0.269c-5.495,0.001-10.975-5.227-10.975-10.722"/>
+<line id="Bug2_1" fill="none" stroke="#000000" x1="279.947" y1="345.548" x2="279.948" y2="238.09"/>
+<path id="Bug3_1" fill="none" stroke="#000000" d="M116.584,80.334c22.019-41.438,71.321-37.775,89.001,0.164"/>
+<path id="Bug4_1" fill="none" stroke="#000000" d="M250.869,139.791c6.487,0,11.371,5.495,11.371,10.99v68.383
+	c0.001,5.495-5.494,10.99-10.989,10.99"/>
+<line id="Bug5_1" fill="none" stroke="#0000FF" x1="107.16" y1="119.642" x2="214.922" y2="119.642"/>
+<line id="Bug6_1" fill="none" stroke="#000000" x1="43.051" y1="130.632" x2="43.051" y2="239.615"/>
+<path id="Bug7_1" fill="none" stroke="#FF0000" d="M141.443,139.636c6.487,0,11.371,5.495,11.371,10.99v68.382
+	c0.001,5.495-5.495,10.99-10.99,10.99"/>
+<path id="Bug8_1" fill="none" stroke="#000000" d="M43.051,130.632c0-6.075,4.916-10.99,10.99-10.99h53.118"/>
+<path id="Bug9_1" fill="none" stroke="#000000" d="M142.261,249.08c6.487,0,11.371,5.494,11.371,10.989v68.382
+	c0.001,5.495-5.495,10.99-10.99,10.99"/>
+<ellipse id="Ant_Bug1" transform="matrix(0.0142 -0.9999 0.9999 0.0142 -236.3231 439.1861)" fill="#00FF00" stroke="#000000" cx="104.572" cy="339.444" rx="5.193" ry="11.265"/>
+<ellipse id="Ant_Bug2" transform="matrix(0.9996 0.0291 -0.0291 0.9996 8.9247 -8.0058)" fill="#FF0000" stroke="#000000" cx="279.931" cy="303.082" rx="5.193" ry="11.266"/>
+<ellipse id="Spider_Bug4" transform="matrix(0.9996 0.0291 -0.0291 0.9996 5.4628 -7.5531)" fill="#FFFF00" stroke="#000000" cx="262.228" cy="183.906" rx="5.193" ry="11.265"/>
+<ellipse id="Lightningbug_Bug7" transform="matrix(0.9996 0.0291 -0.0291 0.9996 5.4534 -4.3929)" fill="#00FFFF" stroke="#000000" cx="153.622" cy="185.126" rx="5.192" ry="11.265"/>
+<ellipse id="Spider_Bug9" transform="matrix(0.9996 0.0292 -0.0292 0.9996 8.6433 -4.3157)" fill="#FFFF00" stroke="#000000" cx="152.326" cy="294.259" rx="5.192" ry="11.265"/>
+<ellipse id="Spider_Bug6" transform="matrix(0.9996 0.0291 -0.0291 0.9996 5.2511 -1.1767)" fill="#FFFF00" stroke="#000000" cx="43.044" cy="179.779" rx="5.192" ry="11.265"/>
+<ellipse id="Spider_Bug5" transform="matrix(0.0463 0.9989 -0.9989 0.0463 271.0013 -44.5457)" fill="#FFFF00" stroke="#000000" cx="158.829" cy="119.65" rx="5.192" ry="11.265"/>
+<ellipse id="Ant_Bug3" transform="matrix(0.0463 0.9989 -0.9989 0.0463 203.2984 -111.6615)" fill="#0000FF" stroke="#000000" cx="160.126" cy="50.636" rx="5.192" ry="11.265"/>
+<ellipse id="Lightningbug_Bug8" transform="matrix(-0.0081 -1 1 -0.0081 -43.9272 195.7108)" fill="#00FFFF" stroke="#000000" cx="75.104" cy="119.642" rx="5.192" ry="11.265"/>
+</svg>

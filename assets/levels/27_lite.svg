@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<circle id="Bug1_1" fill="none" stroke="#000000" stroke-width="7" cx="159.252" cy="220.001" r="64"/>
+<path id="Bug3_1" fill="none" stroke="#000000" stroke-width="7" d="M251.287,305.229c-10.42-6.787-13.363-20.732-6.578-31.15
+	c6.783-10.418,20.73-13.361,31.15-6.578c10.416,6.781,13.363,20.73,6.578,31.148C275.652,309.064,261.705,312.012,251.287,305.229z"
+	/>
+<line id="_x3C_Path_x3E__3_" fill="none" stroke="#000000" stroke-width="7" x1="246.25" y1="275.082" x2="212.988" y2="253.42"/>
+<path id="Bug2_1" fill="none" stroke="#000000" stroke-width="7" d="M66.594,305.229c10.42-6.787,13.364-20.732,6.579-31.15
+	c-6.784-10.418-20.731-13.361-31.151-6.578c-10.417,6.781-13.363,20.73-6.578,31.148C42.229,309.064,56.176,312.012,66.594,305.229z
+	"/>
+<line id="_x3C_Path_x3E__1_" fill="none" stroke="#000000" stroke-width="7" x1="71.632" y1="275.082" x2="104.894" y2="253.42"/>
+<circle id="Bug4_1" fill="none" stroke="#000000" stroke-width="7" cx="159.253" cy="95.635" r="22.513"/>
+<path fill="none" stroke="#00FF00" stroke-width="7" d="M159.239,368.309c-10.608,0-19.208-66.398-19.208-148.307
+	c0-81.909,8.6-148.311,19.208-148.311c10.608,0,19.208,66.4,19.208,148.311C178.447,301.91,169.848,368.309,159.239,368.309"/>
+<path fill="none" stroke="#00FF00" stroke-width="7" d="M33.694,140.691c5.647-8.98,66.434,19.089,135.771,62.694
+	c69.336,43.605,120.967,86.234,115.318,95.214c-5.646,8.98-66.436-19.09-135.771-62.694C79.676,192.3,28.046,149.672,33.694,140.691
+	"/>
+<path fill="none" stroke="#00FF00" stroke-width="7" d="M284.783,140.691c-5.646-8.98-66.434,19.089-135.77,62.694
+	C79.676,246.99,28.046,289.619,33.694,298.6c5.647,8.98,66.435-19.09,135.771-62.694C238.801,192.3,290.432,149.672,284.783,140.691
+	"/>
+<line id="_x3C_Path_x3E__5_" fill="none" stroke="#000000" stroke-width="7" x1="159.252" y1="116.307" x2="159.252" y2="156.001"/>
+<ellipse id="Explodabug_Bug2" fill="#0000FF" stroke="#000000" cx="38.293" cy="271.502" rx="6.5" ry="12.5"/>
+<ellipse id="Explodabug_Bug3" fill="#0000FF" stroke="#000000" cx="281.707" cy="271.502" rx="6.5" ry="12.5"/>
+<ellipse id="Explodabug_Bug4" fill="#0000FF" stroke="#000000" cx="181.766" cy="90.501" rx="6.5" ry="12.5"/>
+<ellipse id="Ant_Bug1" fill="#00FF00" stroke="#000000" cx="188.266" cy="164.018" rx="6.5" ry="12.5"/>
+</svg>

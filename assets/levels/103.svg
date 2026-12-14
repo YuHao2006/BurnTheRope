@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" inkscape:version="0.48.0 r9654" sodipodi:docname="103.svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview79" guidetolerance="10" inkscape:cy="240" gridtolerance="10" inkscape:cx="160" showgrid="false" inkscape:zoom="0.54791667" borderopacity="1" objecttolerance="10" bordercolor="#666666" pagecolor="#ffffff" inkscape:pageopacity="0" inkscape:window-width="640" inkscape:window-y="0" inkscape:window-height="480" inkscape:pageshadow="2" inkscape:current-layer="Layer_1" inkscape:window-x="0" inkscape:window-maximized="0">
+	</sodipodi:namedview>
+<polyline id="polyline3" fill="none" stroke="#000000" points="97.321,362.808 97.321,395.424 66.034,364.137 66.034,331.521 "/>
+<line id="line5" fill="none" stroke="#000000" x1="97.321" y1="395.424" x2="128.692" y2="364.137"/>
+<rect id="rect7" x="75.212" y="309.366" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -205.8982 165.9393)" fill="none" stroke="#00FF00" width="44.304" height="44.305"/>
+<line id="line9" fill="none" stroke="#000000" x1="160.063" y1="395.424" x2="191.35" y2="364.137"/>
+<polyline id="polyline11" fill="none" stroke="#000000" points="159.98,362.808 159.98,395.424 128.692,364.137 "/>
+<rect id="rect13" x="137.869" y="309.366" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -187.5478 210.2467)" fill="none" stroke="#000000" width="44.305" height="44.305"/>
+<polyline id="polyline15" fill="none" stroke="#000000" points="222.721,362.808 222.721,395.424 254.006,364.137 254.006,331.521 
+	"/>
+<line id="line17" fill="none" stroke="#000000" x1="222.636" y1="395.424" x2="191.35" y2="364.137"/>
+<rect id="rect19" x="200.526" y="309.369" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -169.1995 254.5574)" fill="none" stroke="#00FF00" width="44.305" height="44.304"/>
+<line id="line21" fill="none" stroke="#000000" x1="191.309" y1="299.327" x2="191.309" y2="364.137"/>
+<line id="line23" fill="none" stroke="#000000" x1="222.595" y1="300.658" x2="222.595" y2="268.041"/>
+<line id="line25" fill="none" stroke="#000000" x1="128.65" y1="298.902" x2="128.65" y2="364.137"/>
+<line id="line27" fill="none" stroke="#000000" x1="97.364" y1="300.233" x2="97.364" y2="267.617"/>
+<rect id="rect29" x="169.2" y="245.46" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -133.1848 213.6882)" fill="none" stroke="#00FF00" width="44.303" height="44.304"/>
+<rect id="rect31" x="106.54" y="245.463" transform="matrix(0.7071 -0.7071 0.7071 0.7071 -151.5393 169.3821)" fill="none" stroke="#00FF00" width="44.305" height="44.305"/>
+<line id="Bug1_1" fill="none" stroke="#000000" x1="160.02" y1="235" x2="160.02" y2="300.233"/>
+<line id="line34" fill="none" stroke="#000000" x1="128.692" y1="236.329" x2="128.692" y2="203.713"/>
+<polyline id="polyline36" fill="none" stroke="#000000" points="191.523,203.713 160.194,235.041 128.866,203.713 "/>
+<line id="line38" fill="none" stroke="#000000" x1="97.364" y1="44.576" x2="128.651" y2="75.863"/>
+<polyline id="polyline40" fill="none" stroke="#000000" points="97.28,77.193 97.28,44.576 65.993,75.863 65.993,108.48 "/>
+<rect id="rect42" x="75.17" y="86.327" transform="matrix(0.7071 0.7071 -0.7071 0.7071 105.2133 -37.0441)" fill="none" stroke="#000000" width="44.305" height="44.306"/>
+<line id="line44" fill="none" stroke="#000000" x1="160.021" y1="44.576" x2="191.309" y2="75.863"/>
+<polyline id="polyline46" fill="none" stroke="#000000" points="159.938,77.193 159.938,44.576 128.651,75.863 "/>
+<rect id="rect48" x="137.829" y="86.327" transform="matrix(0.7071 0.7071 -0.7071 0.7071 123.5638 -81.3508)" fill="none" stroke="#FF0000" width="44.305" height="44.305"/>
+<polyline id="polyline50" fill="none" stroke="#000000" points="222.68,44.576 253.966,75.863 253.966,108.48 "/>
+<polyline id="polyline52" fill="none" stroke="#000000" points="222.595,77.193 222.595,44.576 191.309,75.863 "/>
+<rect id="rect54" x="200.486" y="86.326" transform="matrix(0.7071 0.7071 -0.7071 0.7071 141.9154 -125.6566)" fill="none" stroke="#000000" width="44.305" height="44.305"/>
+<line id="line56" fill="none" stroke="#000000" x1="222.638" y1="139.767" x2="222.638" y2="172.383"/>
+<line id="line58" fill="none" stroke="#000000" x1="191.268" y1="141.097" x2="191.268" y2="75.863"/>
+<rect id="rect60" x="169.157" y="150.231" transform="matrix(0.7071 0.7071 -0.7071 0.7071 177.9268 -84.7863)" fill="none" stroke="#00FF00" width="44.305" height="44.305"/>
+<line id="line62" fill="none" stroke="#000000" x1="97.322" y1="139.767" x2="97.322" y2="172.383"/>
+<line id="line64" fill="none" stroke="#000000" x1="128.608" y1="141.097" x2="128.608" y2="75.863"/>
+<rect id="rect66" x="106.499" y="150.231" transform="matrix(0.7071 0.7071 -0.7071 0.7071 159.5745 -40.4799)" fill="none" stroke="#00FF00" width="44.304" height="44.304"/>
+<line id="Bug2_1" fill="none" stroke="#000000" x1="160.196" y1="205.001" x2="160.111" y2="139.767"/>
+<polyline id="polyline69" fill="none" stroke="#000000" points="191.482,203.67 191.482,236.287 160.196,205.001 "/>
+<line id="line71" fill="none" stroke="#000000" x1="128.824" y1="236.287" x2="160.111" y2="205.001"/>
+<line id="Bug3_1" fill="none" stroke="#000000" x1="65.993" y1="108.48" x2="128.608" y2="108.48"/>
+<line id="Bug4_1" fill="none" stroke="#000000" x1="191.351" y1="108.48" x2="253.968" y2="108.48"/>
+<ellipse id="Ant_Bug1" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 -88.3873 413.0695)" fill="#00FF00" stroke="#000000" cx="159.818" cy="250.188" rx="8.282" ry="14.652"/>
+<ellipse id="Ant_Bug2" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 6.5834 318.6501)" fill="#FF0000" stroke="#000000" cx="160.675" cy="156.073" rx="8.282" ry="14.65"/>
+<ellipse id="Spider_Bug3" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 -9.9909 207.0794)" fill="#FFFF00" stroke="#000000" cx="97.28" cy="108.474" rx="8.284" ry="14.652"/>
+<ellipse id="Spider_Bug4" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 121.4098 336.8728)" fill="#FFFF00" stroke="#000000" cx="227.089" cy="108.471" rx="8.284" ry="14.651"/>
+</svg>

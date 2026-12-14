@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" inkscape:version="0.48.0 r9654" sodipodi:docname="60.svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview19" guidetolerance="10" inkscape:cy="240" gridtolerance="10" inkscape:cx="160" showgrid="false" inkscape:zoom="0.54791667" borderopacity="1" objecttolerance="10" bordercolor="#666666" pagecolor="#ffffff" inkscape:pageopacity="0" inkscape:window-width="640" inkscape:window-y="0" inkscape:window-height="480" inkscape:pageshadow="2" inkscape:current-layer="Layer_1" inkscape:window-x="0" inkscape:window-maximized="0">
+	</sodipodi:namedview>
+<polyline id="polyline3" fill="none" stroke="#FF0000" points="176.325,62.546 145.069,62.546 145.069,83.89 124.488,83.89 
+	124.488,62.546 98.572,62.546 98.572,138.42 124.488,158.249 124.488,186.288 98.572,299.634 79.517,299.634 79.517,377.168 
+	241.879,377.168 "/>
+<line id="line5" fill="none" stroke="#000000" stroke-width="0.9446" x1="98.572" y1="299.634" x2="222.822" y2="299.634"/>
+<line id="Bug1_1" fill="none" stroke="#000000" stroke-width="0.9446" x1="124.488" y1="182.721" x2="196.905" y2="182.721"/>
+<line id="Bug2_1" fill="none" stroke="#000000" stroke-width="0.9446" x1="79.517" y1="326.8" x2="241.879" y2="326.8"/>
+<polyline id="Bug4_1" fill="none" stroke="#000000" points="189.204,279.946 132.581,279.946 132.581,224.424 "/>
+<polyline id="Bug3_1" fill="none" stroke="#000000" points="132.581,224.424 189.204,224.424 189.204,279.946 "/>
+<line id="Bug5_1" fill="none" stroke="#0000FF" stroke-width="0.9446" x1="98.572" y1="138.42" x2="222.822" y2="138.42"/>
+<polyline id="polyline12" fill="none" stroke="#000000" points="176.325,62.546 176.325,83.89 196.905,83.89 196.905,62.546 
+	222.822,62.546 222.822,138.42 196.905,158.249 196.905,186.288 222.822,299.634 241.879,299.634 241.879,377.168 "/>
+<ellipse id="Spider_Bug1" sodipodi:ry="12.3" sodipodi:rx="5.6700001" sodipodi:cy="190.32899" sodipodi:cx="152.64" fill="#FFFF00" stroke="#000000" cx="154.503" cy="182.721" rx="4.666" ry="10.122">
+</ellipse>
+<ellipse id="Ant_Bug2" sodipodi:ry="12.3" sodipodi:rx="7.973" sodipodi:cy="365.41299" sodipodi:cx="138.998" fill="#FF0000" stroke="#000000" cx="143.277" cy="326.8" rx="6.562" ry="10.122">
+</ellipse>
+<ellipse id="Ant_Bug3" sodipodi:ry="12.3" sodipodi:rx="7.973" sodipodi:cy="287.04099" sodipodi:cx="194.81" fill="#0000FF" stroke="#000000" cx="189.205" cy="262.307" rx="6.562" ry="10.122">
+</ellipse>
+<ellipse id="Lightningbug_Bug4" sodipodi:ry="12.3" sodipodi:rx="7.973" sodipodi:cy="267.54099" sodipodi:cx="126.001" fill="#00FFFF" stroke="#000000" cx="132.582" cy="246.26" rx="6.561" ry="10.122">
+</ellipse>
+<ellipse id="Lightningbug_Bug5" sodipodi:ry="12.3" sodipodi:rx="7.973" sodipodi:cy="136.494" sodipodi:cx="141.948" fill="#00FFFF" stroke="#000000" cx="145.705" cy="138.42" rx="6.561" ry="10.122">
+</ellipse>
+</svg>

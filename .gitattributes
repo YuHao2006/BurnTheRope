@@ -1,0 +1,9 @@
+/Burn-the-Rope-1.2.24.apk binary
+/reverse/decompiled/**/*.c -text -diff
+/assets/** -text
+/android-art/** -text
+/media/** -text
+*.tsv text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf

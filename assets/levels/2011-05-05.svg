@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path fill="none" stroke="#000000" d="M235.177,254.923c10.623-20.183,8.497-46.206-5.311-69.574L137.544,40.581"/>
+<path fill="none" stroke="#000000" d="M204.372,412.372c10.624-20.183,10.708-42.636-5.31-67.067l-74.913-95.361"/>
+<path fill="none" stroke="#000000" d="M129.883,127.173c9.765,0,17.664,9.019,17.664,19.158"/>
+<path fill="none" stroke="#000000" d="M129.883,162.668c9.765,0,17.664-10.728,17.664-16.338"/>
+<circle id="Bug1_1" fill="none" stroke="#000000" cx="137.544" cy="84.219" r="43.638"/>
+<circle id="Bug2_1" fill="none" stroke="#000000" cx="124.151" cy="206.305" r="43.637"/>
+<ellipse id="Lightningbug_Bug1" fill="#00FFFF" stroke="#000000" cx="95.928" cy="84.219" rx="11.479" ry="20.303"/>
+<ellipse id="Lightningbug_Bug2" fill="#00FFFF" stroke="#000000" cx="167.787" cy="210.367" rx="11.477" ry="20.304"/>
+</svg>

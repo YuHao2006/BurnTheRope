@@ -1,0 +1,20 @@
+set(BTR_ORIGINAL_APK "" CACHE FILEPATH "Optional APK overriding the repository assets")
+function(btr_prepare_assets destination)
+    set(source "${CMAKE_CURRENT_FUNCTION_LIST_DIR}/../assets")
+    if(BTR_ORIGINAL_APK)
+        set(source "${BTR_ORIGINAL_APK}")
+        set(inputs "${source}")
+    else()
+        file(GLOB_RECURSE inputs CONFIGURE_DEPENDS "${source}/*")
+    endif()
+    set(script "${CMAKE_CURRENT_FUNCTION_LIST_DIR}/windows/extract_assets.py")
+    set(license "${CMAKE_CURRENT_FUNCTION_LIST_DIR}/../reverse/cpp/FREETYPE-LICENSE.txt")
+    if(BTR_USE_PACKAGE_LIBS)
+        find_file(license_file copyright PATH_SUFFIXES share/freetype REQUIRED)
+        set(license "${license_file}")
+    endif()
+    add_custom_command(OUTPUT "${destination}/.btr-windows-assets"
+        COMMAND Python3::Interpreter "${script}" "${source}" "${destination}" "${license}"
+        DEPENDS ${inputs} "${script}" "${license}"
+        VERBATIM)
+endfunction()

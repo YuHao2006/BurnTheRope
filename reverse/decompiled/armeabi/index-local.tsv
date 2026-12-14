@@ -1,0 +1,6 @@
+elf_address	ghidra_address	name	file	first_line	status
+0x00198ebc	001a8ebc	FUN_001a8ebc	local_00198ebc.c	3	ok
+0x001ae6ec	001be6ec	FUN_001be6ec	local_buffer_io.c	3	ok
+0x001b60a4	001c60a4	FUN_001c60a4	local_buffer_io.c	40	ok
+0x001a24f4	001b24f4	FUN_001b24f4	local_redirect.c	3	ok
+0x001a255c	001b255c	FUN_001b255c	local_redirect.c	46	ok

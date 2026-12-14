@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" inkscape:version="0.48.2 r9819" sodipodi:docname="bonus_14.svg" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview38" inkscape:window-width="640" inkscape:current-layer="Layer_1" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-height="480" inkscape:pageopacity="0" inkscape:pageshadow="2" inkscape:window-maximized="0" guidetolerance="10" inkscape:cx="160" showgrid="false" inkscape:cy="240" borderopacity="1" objecttolerance="10" pagecolor="#ffffff" bordercolor="#666666" gridtolerance="10" inkscape:zoom="0.49166667">
+	</sodipodi:namedview>
+<line id="Bug1_Bug2_Bug3_1" fill="none" stroke="#000000" x1="160.216" y1="94.864" x2="160.216" y2="365.247"/>
+<line id="Bug4_Bug5_Bug6_1" fill="none" stroke="#000000" x1="24.987" y1="230.093" x2="295.421" y2="230.093"/>
+<line id="Bug7_Bug8_Bug9_1" fill="none" stroke="#000000" x1="255.812" y1="134.46" x2="64.622" y2="325.65"/>
+<line id="Bug10_Bug11_Bug12_1" fill="none" stroke="#000000" x1="64.59" y1="134.48" x2="255.817" y2="325.706"/>
+<path id="Bug13_Bug14_Bug15_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M24.987,230.093
+	c0-74.686,60.544-135.229,135.229-135.229c74.686,0,135.23,60.543,135.23,135.229"/>
+<path id="Bug16_Bug17_Bug18_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M295.446,230.093
+	c0,74.685-60.545,135.23-135.23,135.23S24.987,304.778,24.987,230.093"/>
+<path id="Bug19_Bug20_Bug21_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M71.391,230.093
+	c0-49.057,39.769-88.825,88.825-88.825s88.826,39.769,88.826,88.825"/>
+<path id="Bug22_Bug23_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M249.042,230.093
+	c0,49.056-39.77,88.826-88.826,88.826s-88.825-39.77-88.825-88.826"/>
+<path id="Bug24_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M113.928,230.093
+	c0-25.564,20.724-46.289,46.288-46.289c25.565,0,46.289,20.725,46.289,46.289"/>
+<path id="Bug25_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M206.505,230.093
+	c0,25.565-20.724,46.289-46.289,46.289c-25.564,0-46.288-20.724-46.288-46.289"/>
+<ellipse id="Ant_Bug1" sodipodi:rx="17.76" sodipodi:ry="10.036" sodipodi:cy="348.70801" sodipodi:cx="160" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -167.9734 496.8965)" fill="#FFFF00" stroke="#000000" cx="160.219" cy="331.001" rx="9.315" ry="16.483">
+</ellipse>
+<ellipse id="Ant_Bug2_1_" sodipodi:rx="17.76" sodipodi:ry="10.037" sodipodi:cy="262.44501" sodipodi:cx="160" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -87.903 415.4528)" fill="#00FF00" stroke="#000000" cx="160.234" cy="250.929" rx="9.316" ry="16.483">
+</ellipse>
+<ellipse id="Ant_Bug3" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="133.02299" sodipodi:cx="160" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 32.1776 293.2635)" fill="#0000FF" stroke="#000000" cx="160.222" cy="130.817" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug4" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="239.959" sodipodi:cx="40.206001" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -180.153 283.049)" fill="#FF00FF" stroke="#000000" cx="49.036" cy="230.066" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug5" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="239.959" sodipodi:cx="136.979" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -88.793 372.8549)" fill="#FF0000" stroke="#000000" cx="138.854" cy="230.067" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug6" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="239.959" sodipodi:cx="282.34799" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 48.4593 507.7697)" fill="#FFFF00" stroke="#000000" cx="273.775" cy="230.069" rx="9.319" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug7" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="325.66599" sodipodi:cx="74.753998" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -227.074 396.0233)" fill="#00FFFF" stroke="#000000" cx="81.1" cy="309.614" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug8" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="190.125" sodipodi:cx="209.875" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 26.2725 393.4561)" fill="#00FF00" stroke="#000000" cx="206.512" cy="183.816" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug9" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="154.334" sodipodi:cx="245.38901" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 93.0273 392.6324)" fill="#FF00FF" stroke="#000000" cx="239.474" cy="150.598" rx="9.318" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug10" sodipodi:rx="17.759001" sodipodi:ry="10.04" sodipodi:cy="320.927" sodipodi:cx="241.75" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -65.0075 546.5383)" fill="#FF0000" stroke="#000000" cx="236.094" cy="305.217" rx="9.318" ry="16.483">
+</ellipse>
+<ellipse id="Ant_Bug11" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="287.854" sodipodi:cx="209.875" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -64.421 485.7198)" fill="#0000FF" stroke="#000000" cx="206.511" cy="274.521" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug12" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="151.966" sodipodi:cx="74.753998" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -65.8798 232.0383)" fill="#FF00FF" stroke="#000000" cx="81.102" cy="148.398" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug13" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="177.189" sodipodi:cx="28.847" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -132.6243 213.2579)" fill="#00FFFF" stroke="#000000" cx="38.494" cy="171.808" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug14" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="99.542" sodipodi:cx="119.223" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 24.7553 223.8162)" fill="#00FF00" stroke="#000000" cx="122.376" cy="99.742" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug15" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="162.00999" sodipodi:cx="283.80701" transform="matrix(-0.0171 -0.9999 0.9999 -0.0171 122.1453 435.5149)" fill="#FF0000" stroke="#000000" cx="275.13" cy="157.722" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug16" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="312.85501" sodipodi:cx="34.652" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -253.0436 346.7224)" fill="#FFFF00" stroke="#000000" cx="43.881" cy="297.724" rx="9.319" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug17" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="383.021" sodipodi:cx="133.61099" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -224.7347 504.7896)" fill="#0000FF" stroke="#000000" cx="135.726" cy="362.847" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug18" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="292.76901" sodipodi:cx="297.15201" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 13.429 571.3674)" fill="#FF00FF" stroke="#000000" cx="287.515" cy="279.084" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug19" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="197.276" sodipodi:cx="75.720001" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -107.0132 275.7156)" fill="#0000FF" stroke="#000000" cx="81.998" cy="190.451" rx="9.318" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug20" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="202.189" sodipodi:cx="248.293" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 51.3459 440.4968)" fill="#00FFFF" stroke="#000000" cx="242.168" cy="195.013" rx="9.319" ry="16.482">
+</ellipse>
+<ellipse id="Explodabug_Bug21" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="151.966" sodipodi:cx="122.209" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -21.0789 276.0767)" stroke="#000000" cx="125.146" cy="148.398" rx="9.319" ry="16.482">
+</ellipse>
+<ellipse id="Ant_Bug22" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="279.83301" sodipodi:cx="248.293" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -20.6953 513.8127)" fill="#FFFF00" stroke="#000000" cx="242.167" cy="267.077" rx="9.319" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug23_1_" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="282.72501" sodipodi:cx="74.753998" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -187.2249 355.4843)" fill="#00FF00" stroke="#000000" cx="81.101" cy="269.759" rx="9.318" ry="16.481">
+</ellipse>
+<ellipse id="Ant_Bug24" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="194.73801" sodipodi:cx="142.243" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -41.858 335.0482)" fill="#FFFF00" stroke="#000000" cx="143.74" cy="188.096" rx="9.319" ry="16.482">
+</ellipse>
+<ellipse id="Explodabug_Bug25" sodipodi:rx="17.757999" sodipodi:ry="10.04" sodipodi:cy="287.854" sodipodi:cx="145.05099" transform="matrix(-0.0172 -0.9999 0.9999 -0.0172 -125.619 425.5619)" stroke="#000000" cx="146.345" cy="274.52" rx="9.318" ry="16.481">
+</ellipse>
+</svg>

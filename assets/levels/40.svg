@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="Bug1_2" fill="none" stroke="#000000" d="M79.273,229.48l0.043,75.292c0,0,11.922,35.996,38.26,45.858"/>
+<path id="Bug2_2" fill="none" stroke="#000000" d="M243.408,218.975v85.799c0,0-10.706,41.72-38.459,45.859"/>
+<polyline id="Bug3_1" fill="none" stroke="#000000" points="79.273,218.518 120.267,155.615 202.258,155.615 243.256,218.518 "/>
+<path fill="none" stroke="#0000FF" d="M204.951,350.633c0,24.126-19.558,43.688-43.688,43.688s-43.688-19.56-43.688-43.688
+	c0-24.125,19.558-43.688,43.688-43.688C185.392,306.945,204.951,326.507,204.951,350.633z"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M79.317,229.024v-85.8c0,0,11.922-35.998,38.26-45.857"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M243.256,218.518l0.152-75.295c0,0-10.706-41.719-38.457-45.857"/>
+<polyline id="Bug4_1" fill="none" stroke="#000000" points="79.273,229.48 120.267,292.383 202.258,292.383 243.256,229.48 "/>
+<circle fill="none" stroke="#00FF00" cx="161.264" cy="97.365" r="43.687"/>
+<polyline fill="none" stroke="#000000" points="204.951,97.366 161.264,97.366 161.264,141.052 "/>
+<polyline fill="none" stroke="#000000" points="117.576,350.633 161.264,350.635 161.264,306.945 "/>
+<ellipse id="Ant_Bug1" fill="#0000FF" stroke="#000000" cx="77.888" cy="162.161" rx="17.926" ry="10.134"/>
+<ellipse id="Ant_Bug2" fill="#00FF00" stroke="#000000" cx="243.408" cy="287.864" rx="17.928" ry="10.134"/>
+<ellipse id="Spider_Bug3" fill="#FFFF00" stroke="#000000" cx="160.079" cy="155.615" rx="17.928" ry="10.134"/>
+<polygon fill="none" stroke="#00FF00" points="136.728,264.444 113.377,224 136.728,183.555 183.43,183.555 206.781,224 
+	183.43,264.444 "/>
+</svg>

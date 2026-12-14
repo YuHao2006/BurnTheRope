@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<polygon fill="none" stroke="#000000" points="104.667,118.333 104.667,142.667 65.667,97.333 104.667,52 104.667,74.333 
+	143.667,74.333 143.667,118.333 "/>
+<polygon fill="none" stroke="#000000" points="149.417,375.738 149.417,402.378 106.722,352.75 149.417,303.121 149.417,327.571 
+	192.11,327.571 192.11,375.738 "/>
+<polygon fill="none" stroke="#000000" points="203.434,373.302 203.434,396.042 166.988,353.679 203.434,311.314 203.434,332.187 
+	240.877,332.187 240.877,373.302 "/>
+<polygon fill="none" stroke="#000000" points="188.417,318.805 188.417,342.333 139.708,298.5 188.417,254.666 188.417,276.261 
+	237.127,276.261 237.127,318.805 "/>
+<polygon fill="none" stroke="#7F7FFF" points="127.667,320.505 127.667,339.632 94.5,304 127.667,268.367 127.667,285.922 
+	158.321,285.922 158.321,320.506 "/>
+<polygon fill="none" stroke="#7F7FFF" points="105,216.333 105,237.962 70.333,197.667 105,157.371 105,177.223 139.667,177.223 
+	139.667,216.333 "/>
+<line fill="none" stroke="#7F7FFF" x1="162.333" y1="209.333" x2="139.667" y2="209.333"/>
+<line id="Bug2_1" fill="none" stroke="#000000" x1="233.333" y1="195.667" x2="162.333" y2="209.333"/>
+<line fill="none" stroke="#000000" x1="143.667" y1="118.333" x2="233.333" y2="195.667"/>
+<line id="Bug1_1" fill="none" stroke="#000000" x1="213.5" y1="197.667" x2="143.667" y2="118.333"/>
+<line fill="none" stroke="#000000" x1="139.667" y1="197.667" x2="213.5" y2="197.667"/>
+<ellipse id="Spider_Bug2" fill="#FFFF00" stroke="#000000" cx="178.625" cy="205.76" rx="20.302" ry="11.478"/>
+<ellipse id="Ant_Bug1" fill="#7F7FFF" stroke="#000000" cx="173.198" cy="157" rx="20.302" ry="11.478"/>
+</svg>

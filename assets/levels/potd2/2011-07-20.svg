@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<line fill="none" stroke="#000000" x1="126.007" y1="373.176" x2="128.495" y2="133.931"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M34.68,326.532c9.415,4.758,158.097-19.757,175.953-37.612"/>
+<path fill="none" stroke="#000000" d="M193.491,406.768c0,0-168.226-84.991-158.811-80.235"/>
+<line fill="none" stroke="#000000" x1="87.784" y1="250.352" x2="169.207" y2="238.923"/>
+<path id="Bug5_Bug6_1" fill="none" stroke="#000000" d="M40.644,200.711c17.142-4.642,136.777-7.142,158-17.264"/>
+<path fill="none" stroke="#000000" d="M128.504,134.036c32.065-4.69,62.351-11.3,70.701-20.104"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M38.501,143.216c0,0,46.63-2.834,90.003-9.18"/>
+<path id="Bug3_1" fill="none" stroke="#FF0000" d="M116.396,88.791C94.2,81.236,75.311,124.209,50.989,112.64
+	c-16.528-7.319-15.583-32.112,20.072-33.765C54.768,65.18,51.463,41.332,70.897,43.354c27.316,7.186,25.191,44.731,36.525,52.286"/>
+<path id="_x3C_Path_x3E_" fill="none" stroke="#FF0000" d="M242.245,115.68c-14.556-11.392-20.409-56.413,2.743-54.005
+	c32.539,8.561,37.971,75.311,27.634,83.749"/>
+<path id="Bug4_1" fill="none" stroke="#FF0000" d="M285.701,135.509c-17.72-19.619-60.121,16.876-74.888,11.813
+	c-16.455-4.641-4.008-51.683,41.558-40.925"/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="95.481" cy="319.505" rx="20.304" ry="11.479"/>
+<ellipse id="Spider_Bug2" fill="#FFFF00" stroke="#000000" cx="78.521" cy="140.694" rx="20.303" ry="11.479"/>
+<ellipse id="Lightningbug_Bug3" fill="#00FFFF" stroke="#000000" cx="62.974" cy="113.931" rx="20.304" ry="11.479"/>
+<ellipse id="Lightningbug_Bug4" fill="#00FFFF" stroke="#000000" cx="229.453" cy="145.423" rx="20.303" ry="11.479"/>
+<ellipse id="Ant_Bug5" fill="#0000FF" stroke="#000000" cx="72.29" cy="199.868" rx="20.304" ry="11.479"/>
+<ellipse id="Ant_Bug6" fill="#00FF00" stroke="#000000" cx="169.207" cy="190.85" rx="20.304" ry="11.479"/>
+</svg>

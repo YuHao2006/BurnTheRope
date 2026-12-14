@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<polygon id="_x3C_Path_x3E__1_" fill="none" stroke="#000000" points="160.49,74.552 184.392,124.406 241.302,132.399 
+	201.164,171.208 210.765,226 160.49,195.05 110.22,226 119.82,171.208 78.697,132.399 135.355,124.406 "/>
+<polyline id="Bug2_1" fill="none" stroke="#000000" points="241.302,226 241.302,377.448 184.392,280.147 "/>
+<line id="_x3C_Path_x3E_" fill="none" stroke="#000000" x1="135.609" y1="280.147" x2="184.392" y2="280.147"/>
+<line id="Bug1_1" fill="none" stroke="#000000" x1="78.697" y1="377.448" x2="135.609" y2="280.147"/>
+<line fill="none" stroke="#000000" x1="78.697" y1="226" x2="110.22" y2="226"/>
+<line fill="none" stroke="#000000" x1="209.78" y1="226" x2="241.302" y2="226"/>
+<polyline id="Bug3_1_3_" fill="none" stroke="#00FF00" points="241.302,377.448 184.392,377.448 184.392,226 "/>
+<polyline fill="none" stroke="#FF0000" points="184.392,226 184.392,74.552 241.302,74.552 241.302,226 "/>
+<polyline fill="none" stroke="#FF0000" points="135.609,226 135.609,377.448 78.697,377.448 78.697,226 "/>
+<polyline id="Bug4_1_1_" fill="none" stroke="#00FF00" points="78.697,226 78.697,74.552 135.609,74.552 135.609,226 "/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="107.153" cy="327.608" rx="17.137" ry="9.688"/>
+<ellipse id="Ant_Bug2" fill="#00FF00" stroke="#000000" cx="241.3" cy="313.716" rx="17.139" ry="9.688"/>
+<ellipse id="Lightningbug_Bug3" fill="#00FFFF" stroke="#000000" cx="184.392" cy="261.121" rx="17.137" ry="9.688"/>
+<ellipse id="Lightningbug_Bug4" fill="#00FFFF" stroke="#000000" cx="78.696" cy="100.179" rx="17.138" ry="9.688"/>
+</svg>

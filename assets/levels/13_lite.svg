@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="svg2" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" sodipodi:docname="13.svg" inkscape:version="0.48.0 r9654"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="_x3C_Path_x3E__3_" inkscape:connector-curvature="0" fill="none" stroke="#FF0000" d="M120.075,355.937
+	c-36.339-11.99-59.096-49.868-59.096-84.758c0-31.116,6.901-55.213,32.176-71.918c16.106-10.646,40.18-3.422,61.415-3.422
+	c16.861,0,45.11-10.981,58.997-4.028c31.051,15.548,44.985,44.167,44.985,79.369c0,32.415-22.402,73.12-52.726,84.934"/>
+<path id="Bug1_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M146.206,195.528
+	c0,0,4.213-28.422-12.015-39.495c-16.229-11.074,17.176-12.377,19.172-11.074c1.42,0.926,11.96,15.856,14.443,30.738"/>
+<path id="_x3C_Path_x3E__2_" inkscape:connector-curvature="0" fill="none" stroke="#00FF00" d="M220.249,145.997
+	c-23.438,13.627-48.63,10.364-52.443,29.7C163.993,195.032,209.116,172.854,220.249,145.997z"/>
+<path id="_x3C_Path_x3E__1_" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M205.827,356.112
+	c43.172,1.013,75.017,4.238,91.007,13.346"/>
+<path id="Bug2_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M120.075,355.937
+	c13.331-0.194,27.704-0.237,42.871-0.237c15.276,0,29.613,0.102,42.881,0.413"/>
+<path id="_x3C_Path_x3E_" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M31.167,366.548
+	c12.577-7.708,45.125-9.974,88.909-10.611"/>
+<ellipse id="Ant_Bug1" sodipodi:rx="6.6669998" sodipodi:cy="174.838" sodipodi:cx="143.132" sodipodi:ry="15.079" fill="#00FF00" stroke="#000000" cx="143.132" cy="174.838" rx="6.667" ry="15.079">
+</ellipse>
+<ellipse id="Ant_Bug2" sodipodi:rx="6.6669998" sodipodi:cy="352.25" sodipodi:cx="136.465" sodipodi:ry="15.078" fill="#FF0000" stroke="#000000" cx="153.949" cy="350.25" rx="6.667" ry="15.078">
+</ellipse>
+</svg>

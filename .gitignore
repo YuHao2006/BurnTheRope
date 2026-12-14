@@ -1,0 +1,15 @@
+/build/
+/dist/
+/outputs/
+/$PWD/
+/AGENTS.md
+/reverse/decompiled/android/
+*.apk
+!/Burn-the-Rope-1.2.24.apk
+*.jks
+*.keystore
+*.mp4
+*.pyc
+.env
+.env.*
+__pycache__/

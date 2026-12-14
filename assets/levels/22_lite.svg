@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_2" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg" inkscape:version="0.48.0 r9654" sodipodi:docname="FP_48.svg"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path fill="none" stroke="#00FF00" stroke-width="7" d="M161.289,291.348C13.827,309.598,98.354,102.629,113.327,69.66
+	c0,0,226.471,182.179,71.592,221.688"/>
+<path id="Bug9_x5F_" fill="none" stroke="#FF0000" d="M88.777,203.744c-11.699-6.396-9.186-21.243-10.185-15.453"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M172.706,262.553c0,0-12.79-31.548-52.07-43.399
+	c-12.994-3.922-26.075-12.246-31.858-15.404"/>
+<path id="Bug7_x5F_" fill="none" stroke="#FF0000" d="M138.105,274.089c-4.212,0.441-8.743,1.291-13.602,2.645"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M183.772,290.81c0,0-13.646-20.084-45.666-16.721"/>
+<path id="Bug6_x5F_" fill="none" stroke="#FF0000" d="M208.604,271.646c4.072-4.062,7.801-8.35,10.321-12.445"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M184.919,291.348c4.379-13.675,13.027-9.075,23.686-19.702"/>
+<path id="Bug4_x5F_" fill="none" stroke="#FF0000" d="M200.471,170.339c-2.041-5.398,3.231-3.165-9.757-14.107"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M167.554,217.728c1.609-23.514,31.078-11.055,32.917-47.389"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M157.673,187.963c-7.199-11.081-13.811,1.892-34.51-38.374"/>
+<path id="Bug2_x5F_" fill="none" stroke="#FF0000" stroke-width="7" d="M151.535,127.484c1.332-5.552,1.57-12.431-0.736-20.562"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M141.958,144.264c0,0,6.938-5.787,9.577-16.779"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M145.048,178.743c-15.232,3.942-33.227-18.483-45.554-20.736"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M138.53,226.704c0,0-14.091-10.244-10.813-33.793"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M170.062,246.35c6.903-20.556,38.543,0,43.703-41.111"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M178.56,201.744c2.231-2.235,6.016-7.975,2.887-25.072"/>
+<path id="Bug1_x5F__1_" fill="none" stroke="#FF0000" stroke-width="7" d="M116.92,103.339c-2.683-5.477-2.673-20.086-2.087-26.814"
+	/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M132.1,119.617c-1.842-4.334-11.579-8.928-15.18-16.278"/>
+<path id="A1_" fill="none" stroke="#000000" stroke-width="7" d="M243.464,378.628c-4.166,4.667-9.861-2.96-35.663,1.712
+	c0,0-7.33-5-5.836-36.747c-10.703-30.189-40.676-52.245-40.676-52.245"/>
+<path id="Bug12_x5F_13_x5F_" fill="none" stroke="#000000" stroke-width="7" d="M123.164,98.429c0,0,46.804,105.074,46.804,144.5
+	c0,40.654,36.33,83.744,49.333,94.098c12.581,7.551,28.996,35.058,24.163,41.603"/>
+<ellipse id="Explodabug_x5F_Bug9" fill="#FF0000" stroke="#000000" cx="83.027" cy="195.361" rx="5.75" ry="9.5"/>
+<ellipse id="Explodabug_x5F_Bug1" fill="#FF0000" stroke="#000000" cx="115.736" cy="85.024" rx="5.75" ry="9.5"/>
+<ellipse id="Explodabug_x5F_Bug7" fill="#FF0000" stroke="#000000" cx="130.253" cy="276.733" rx="5.75" ry="9.5"/>
+<ellipse id="Explodabug_x5F_Bug5" fill="#FF0000" stroke="#000000" cx="196.762" cy="162.442" rx="5.75" ry="9.5"/>
+<ellipse id="Explodabug_x5F_Bug6" fill="#FF0000" stroke="#000000" cx="213.551" cy="262.553" rx="5.75" ry="9.5"/>
+<ellipse id="Ant_A1" transform="matrix(0.9944 -0.1059 0.1059 0.9944 -35.2606 23.2807)" fill="#FF0000" stroke="#000000" cx="201.546" cy="343.601" rx="6.274" ry="3.292"/>
+</svg>

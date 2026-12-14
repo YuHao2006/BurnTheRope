@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<line fill="none" stroke="#FF007F" x1="79.146" y1="68.167" x2="79.146" y2="158.77"/>
+<line id="Bug2_1" fill="none" stroke="#FF007F" x1="190.392" y1="68.167" x2="190.392" y2="201.203"/>
+<line fill="none" stroke="#FF007F" x1="79.146" y1="68.167" x2="190.392" y2="161.063"/>
+<line fill="none" stroke="#FF007F" x1="79.146" y1="158.77" x2="190.392" y2="142.14"/>
+<path id="Bug3_1" fill="none" stroke="#FF007F" d="M79.146,158.77c9.449,10.628,25.941,29.359,45.875,37.466
+	c18.781,7.637,40.521,4.968,65.371,4.968"/>
+<path fill="none" stroke="#FF007F" d="M293.608,201.203v180.629c0,0-135.711,0-158.839,0c-3.661-28.119-7.836-77.409-18.541-94.995
+	C104.76,262.371,54.9,229.627,26.391,209.23c3.823-28.287,20.261-41.284,52.755-50.461"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M190.392,201.203c51.227,0,103.217,0,103.217,0"/>
+<line fill="none" stroke="#FF007F" x1="79.146" y1="106.587" x2="190.392" y2="201.203"/>
+<line fill="none" stroke="#FF007F" x1="79.146" y1="127.804" x2="190.392" y2="113.468"/>
+<path fill="none" stroke="#FF007F" d="M190.392,201.203c10.759,26.499,30.965,69.194,30.965,98.239
+	c0,27.916-20.896,62.711-30.965,82.39"/>
+<ellipse id="Ant_Bug1" fill="#FF007F" stroke="#000000" cx="246.487" cy="200.377" rx="20.304" ry="11.479"/>
+<ellipse id="Ant_Bug2" fill="#FF00FF" stroke="#000000" cx="192.055" cy="88.628" rx="20.304" ry="11.479"/>
+<ellipse id="Ant_Bug3" fill="#FFFF00" stroke="#000000" cx="125.333" cy="194.585" rx="20.304" ry="11.479"/>
+</svg>

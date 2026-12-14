@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<line id="Bug4_1_1_" fill="none" stroke="#0000FF" x1="252.707" y1="404.271" x2="252.707" y2="178"/>
+<path id="Bug1_1" fill="none" stroke="#000000" d="M158.293,75.73c52.064-0.078,94.334,42.065,94.414,94.128
+	c0.078,52.063-43.01,95.027-95.076,95.105"/>
+<path fill="none" stroke="#FF0000" d="M157.631,264.964c-24.873-0.037-45.064,20.098-45.104,44.971
+	c-0.036,24.873,20.098,45.066,44.971,45.104"/>
+<line id="Bug3_1" fill="none" stroke="#000000" x1="157.424" y1="404.271" x2="252.707" y2="404.271"/>
+<line fill="none" stroke="#FF0000" x1="157.497" y1="355.036" x2="157.424" y2="404.271"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M63.293,309.858c0-52.358,42.874-94.128,94.414-94.128
+	c23.126,0,45.766-19.361,45.766-45.796s-23.568-44.971-45.104-44.971c0-16.13-0.076-49.233-0.076-49.233"/>
+<path fill="none" stroke="#000000" d="M157.424,404.271c-52.59,0-94.131-42.054-94.131-94.412"/>
+<circle id="Bug5_1_1_" fill="none" stroke="#0000FF" cx="160.001" cy="240" r="62.581"/>
+<polyline id="Bug4_1" fill="none" stroke="#00FF00" points="63.293,309.858 63.293,75.73 158.293,75.73 "/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="238.04" cy="214.311" rx="20.302" ry="11.476"/>
+<ellipse id="Ant_Bug2" fill="#00FF00" stroke="#000000" cx="203.473" cy="165.942" rx="20.303" ry="11.477"/>
+<ellipse id="Ant_Bug3" fill="#0000FF" stroke="#000000" cx="205.169" cy="404.271" rx="20.302" ry="11.478"/>
+<ellipse id="Lightningbug_Bug4_1_" fill="#00FFFF" stroke="#000000" cx="252.708" cy="302.581" rx="20.302" ry="11.477"/>
+<ellipse id="Lightningbug_Bug5" fill="#00FFFF" stroke="#000000" cx="157.424" cy="177.419" rx="20.303" ry="11.477"/>
+</svg>

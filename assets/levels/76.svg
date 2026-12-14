@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<rect id="Bug1_1" x="69.024" y="60.59" fill="none" stroke="#000000" width="113.972" height="129.592"/>
+<rect id="Bug2_1" x="70.141" y="260.071" fill="none" stroke="#000000" width="113.972" height="129.594"/>
+<polyline id="Bug3_1" fill="none" stroke="#000000" points="184.113,95.542 248.059,95.542 248.059,354.087 182.996,354.087 "/>
+<polyline id="Bug4_1" fill="none" stroke="#000000" points="182.996,124.885 221.241,124.885 221.241,316.61 184.113,316.61 "/>
+<line id="Bug5_1" fill="none" stroke="#000000" x1="163.697" y1="260.071" x2="163.697" y2="190.181"/>
+<path fill="none" stroke="#00FF00" d="M69.024,190.181c0,0,91.928,25.423,1.117,69.89"/>
+<rect x="92.185" y="93.002" fill="none" stroke="#00FF00" width="61.028" height="44.468"/>
+<rect x="102.667" y="309.621" fill="none" stroke="#0000FF" width="61.03" height="44.465"/>
+<path fill="none" stroke="#000000" d="M182.996,190.181c0,0,57.29,26.059,1.117,69.89"/>
+<ellipse id="Spider_Bug2" fill="#FFFF00" stroke="#000000" cx="183.899" cy="295.652" rx="5.068" ry="10.996"/>
+<ellipse id="Spider_Bug1" fill="#FFFF00" stroke="#000000" cx="132.508" cy="190.831" rx="5.068" ry="10.995"/>
+<ellipse id="Ant_Bug3" fill="#00FF00" stroke="#000000" cx="247.934" cy="237.735" rx="5.068" ry="10.995"/>
+<ellipse id="Ant_Bug4" fill="#0000FF" stroke="#000000" cx="221.241" cy="227.008" rx="5.068" ry="10.995"/>
+<ellipse id="Waterbug_Bug5" fill="#FF00FF" stroke="#000000" cx="163.697" cy="227.008" rx="5.068" ry="10.995"/>
+</svg>

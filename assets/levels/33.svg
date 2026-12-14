@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="0 0 320 480"
+   id="svg2"
+   version="1.1"
+   inkscape:version="0.48.0 r9654"
+   width="100%"
+   height="100%"
+   sodipodi:docname="33.svg">
+  <metadata
+     id="metadata14">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs12" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="640"
+     inkscape:window-height="480"
+     id="namedview10"
+     showgrid="false"
+     inkscape:zoom="0.54791667"
+     inkscape:cx="160"
+     inkscape:cy="240"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg2" />
+  <circle
+     cx="161.75"
+     cy="151.5"
+     r="71.875"
+     id="circle4"
+     sodipodi:cx="161.75"
+     sodipodi:cy="151.5"
+     sodipodi:rx="71.875"
+     sodipodi:ry="71.875"
+     transform="translate(0,-12)"
+     style="fill:none;stroke:#000000" />
+  <path
+     d="m 207.469,275.538 c 15.975,13.183 26.156,33.134 26.156,55.462 0,39.695 -32.18,71.875 -71.875,71.875 -39.695,0 -71.875,-32.18 -71.875,-71.875 0,-23.61 11.384,-44.563 28.963,-57.665"
+     id="path6"
+     inkscape:connector-curvature="0"
+     style="fill:none;stroke:#000000" />
+  <path
+     id="Bug1_1"
+     d="m 118.838,273.335 c 11.976,-8.927 26.827,-14.21 42.912,-14.21 17.367,0 33.295,6.159 45.719,16.413"
+     inkscape:connector-curvature="0"
+     style="fill:none;stroke:#000000" />
+  <ellipse
+     id="Spider_Bug1"
+     cx="155.133"
+     cy="271.125"
+     rx="5.6690001"
+     ry="12.3"
+     sodipodi:cx="155.133"
+     sodipodi:cy="271.125"
+     sodipodi:rx="5.6690001"
+     sodipodi:ry="12.3"
+     transform="translate(0,-12)"
+     style="fill:#ffff00;stroke:#000000" />
+</svg>

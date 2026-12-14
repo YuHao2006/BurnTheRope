@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="_x3C_Path_x3E__4_" fill="none" stroke="#000000" d="M87.613,379.267c-19.116-31.657-33.715-53.452-33.715-125.885
+	s45.917-108.069,51.354-191.01"/>
+<path id="_x3C_Path_x3E__3_" fill="none" stroke="#000000" d="M131.669,127.501c0-40.053-8.291-66.768-8.291-66.768"/>
+<path id="_x3C_Path_x3E__2_" fill="none" stroke="#000000" d="M131.994,377.815c6.655-56.111,27.008-69.292,27.008-124.249
+	c0-54.958-21.134-52.79-27.332-126.065"/>
+<path id="_x3C_Path_x3E__1_" fill="none" stroke="#000000" d="M81.782,257.115c0,70.304,50.212,80.437,50.212,120.7"/>
+<path id="_x3C_Path_x3E_" fill="none" stroke="#000000" d="M131.669,127.501c-9.212,56.673-49.887,88.327-49.887,129.614"/>
+<path fill="none" stroke="#000000" d="M217.9,276.906c0,0-9.104,0-26.432,12.076c-7.107-11.66-21.768-12.076-21.768-12.076
+	s0-5.16,0-18.742h96.4v18.742H217.9"/>
+<path fill="none" stroke="#000000" d="M166.984,244.335c54.476-48.103,83.117-90.864,90.572-112.007
+	c8.971-25.438,2.277-36.524-4.283-40.189"/>
+<path id="Bug1_Bug2_1" fill="none" stroke="#000000" d="M115.308,290.643c-18.516,0-33.525-15.011-33.525-33.523
+	c0-18.521,15.011-33.528,33.524-33.528v0.001c18.515,0,33.523,15.012,33.523,33.527
+	C148.831,275.633,133.822,290.643,115.308,290.643L115.308,290.643z"/>
+<ellipse id="Explodabug_Bug1" transform="matrix(-0.9999 -0.01 0.01 -0.9999 228.3461 448.2992)" fill="#FF0000" stroke="#000000" cx="115.299" cy="223.576" rx="5.833" ry="11.666"/>
+<ellipse id="Explodabug_Bug2" transform="matrix(-1 -0.01 0.01 -1 227.6963 582.3869)" fill="#FF0000" stroke="#000000" cx="115.298" cy="290.626" rx="5.834" ry="11.666"/>
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<line id="_x3C_Path_x3E__2_" fill="none" stroke="#0000FF" x1="200.77" y1="240.456" x2="118.856" y2="240.456"/>
+<polyline id="Bug2_1" fill="none" stroke="#000000" points="78.087,169.719 119.044,98.782 200.956,98.782 241.913,169.719 "/>
+<polygon id="_x3C_Path_x3E_" fill="none" stroke="#000000" points="241.913,232.134 200.956,303.072 119.044,303.072 
+	78.087,232.134 119.044,161.195 200.956,161.195 "/>
+<polyline id="Bug1_1" fill="none" stroke="#000000" points="241.913,169.719 200.956,240.659 241.913,311.191 200.956,382.132 
+	119.044,382.132 78.087,311.191 119.044,240.659 78.087,169.719 "/>
+<ellipse id="Ant_Bug1_1_" fill="#00FF00" stroke="#000000" cx="159.813" cy="382.132" rx="11.477" ry="20.304"/>
+<ellipse id="Ant_Bug2" fill="#0000FF" stroke="#000000" cx="154.589" cy="98.782" rx="11.477" ry="20.304"/>
+</svg>

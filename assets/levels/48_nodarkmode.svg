@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<path id="Bug3_1" fill="none" stroke="#000000" stroke-width="7" d="M187.839,267.996c11.299-5.758,18.245-14.729,15.53-20.059
+	c-4.014-10.664-9.841-23.147-16.732-37.002c-7.644-15.364-16.595-32.413-25.829-50.54h-0.003
+	C128.112,96.229,79.543,55.454,79.543,55.454"/>
+<path fill="none" stroke="#0000FF" stroke-width="7" d="M79.543,55.454c0,0,4.498,63.23,37.192,127.396h0.001
+	c8.782,17.236,16.928,33.693,24.531,48.348c7.603,14.656,14.663,27.51,21.274,37.542c2.717,5.33,13.999,5.013,25.297-0.744"/>
+<line fill="none" stroke="#FF0000" stroke-width="7" x1="163.358" y1="220.264" x2="206.302" y2="304.542"/>
+<path id="Bug2_1_1_" fill="none" stroke="#0000FF" stroke-width="7" d="M118.5,368.427c-17.95-16.318-40.943-42.934-27.296-106.024
+	c13.647-63.09-6.675-76.293-32.042-50.481"/>
+<path id="_x3C_Path_x3E_" fill="none" stroke="#FF0000" stroke-width="7" d="M144.701,325.663
+	c-21.441-42.078-22.865-84.242-3.185-94.27"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M163.699,270.25c-16.189,18.58-16.381,30.042-18.999,55.413"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M196.827,385.042c27.295-3.561,29.075-30.263,0-27.889
+	c-29.077,2.374-26.109-17.209-17.209-24.923c8.901-7.713,18.989-12.461-4.153-19.581c-23.142-7.121-11.766-42.399-11.766-42.399"/>
+<path fill="none" stroke="#FF0000" stroke-width="7" d="M203.852,249.387c24.685,0,34.922,6.232,56.988,19.029
+	c-21.44-42.079-54.522-67.51-74.203-57.482"/>
+<path id="Bug1_1_1_" fill="none" stroke="#000000" stroke-width="7" d="M196.827,385.042c-27.295,3.561-60.377-0.297-78.327-16.615"
+	/>
+<path id="_x3C_Path_x3E__1_" fill="none" stroke="#000000" stroke-width="7" d="M203.852,249.387c0,0,37.107,18.387,21.415,40.135
+	c-13.316,20.222-2.516,17.463,9.259,17.747c11.774,0.282,26.527,13.501,2.588,30.175c-23.938,16.673,1.397,37.361-40.286,47.599"/>
+<ellipse id="Ant_Bug1_1_" fill="#0000FF" stroke="#000000" cx="150.591" cy="382.075" rx="10.215" ry="18.071"/>
+<ellipse id="Spider_Bug2" fill="#FFFF00" stroke="#000000" cx="88.831" cy="262.403" rx="10.216" ry="18.073"/>
+<ellipse id="Ant_Bug3" fill="#FF0000" stroke="#000000" cx="144.701" cy="132.22" rx="10.216" ry="18.071"/>
+</svg>

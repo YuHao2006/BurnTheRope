@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" inkscape:version="0.48.0 r9654" sodipodi:docname="104.svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:cc="http://creativecommons.org/ns#" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:svg="http://www.w3.org/2000/svg"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview29" inkscape:pageopacity="0" inkscape:window-x="0" inkscape:window-y="0" inkscape:window-height="480" inkscape:window-width="640" inkscape:pageshadow="2" inkscape:current-layer="Layer_1" inkscape:zoom="0.54791667" inkscape:cx="160" guidetolerance="10" inkscape:cy="240" objecttolerance="10" bordercolor="#666666" showgrid="false" borderopacity="1" gridtolerance="10" pagecolor="#ffffff" inkscape:window-maximized="0">
+	</sodipodi:namedview>
+<circle id="circle3" fill="none" stroke="#000000" cx="159.973" cy="237.882" r="56.999"/>
+<path id="path5" fill="none" stroke="#000000" d="M166.877,181.299c14.957,0,33.4,6.349,50.121,19.132
+	c41.201,31.499,49.064,90.434,17.566,131.635c-31.498,41.199-90.437,49.068-131.638,17.567
+	c-10.641-8.136-19.216-19.274-25.306-30.293"/>
+<path id="path7" fill="none" stroke="#000000" d="M228.564,136.889c5.248,5.646,9.694,11.829,13.316,18.383"/>
+<path id="Bug2_x5F_" fill="none" stroke="#000000" d="M80.373,150.484c1.463-2.302,3.037-4.56,4.725-6.767
+	c31.499-41.201,90.435-49.066,131.634-17.567c4.313,3.296,8.259,6.893,11.834,10.739"/>
+<path id="path10" fill="none" stroke="#000000" d="M73.574,163.27c1.909-4.377,4.174-8.652,6.799-12.786"/>
+<path id="Bug1_x5F_" fill="none" stroke="#000000" d="M143.311,292.407c-18.244-2.372-32.953-11.168-40.649-17.054
+	c-35.03-26.78-45.96-73.397-29.088-112.083"/>
+<path id="path13" fill="none" stroke="#000000" d="M217.076,238.268c-0.168,19.628-6.469,39.373-19.309,56.169
+	c-31.5,41.199-90.434,49.063-131.634,17.564c-41.2-31.499-49.068-90.437-17.57-131.637c8.136-10.642,18.103-19.059,29.121-25.149"/>
+<path id="Bug3_1" fill="none" stroke="#000000" d="M104.25,225.852c3.653-19.208,7.349-29.26,20.417-46.352
+	c26-37.5,88.14-47.837,129.34-16.339c41.199,31.5,49.065,90.433,17.566,131.633c-8.138,10.644-18.103,19.062-29.121,25.149"/>
+<circle id="Bug7_1" fill="none" stroke="#000000" cx="241.462" cy="154.833" r="41.288"/>
+<circle id="circle17" fill="none" stroke="#000000" cx="76.853" cy="155.216" r="41.288"/>
+<circle id="Bug5_1" fill="none" stroke="#000000" cx="243.605" cy="319.69" r="41.288"/>
+<circle id="Bug6_1" fill="none" stroke="#000000" cx="78.405" cy="319.944" r="41.288"/>
+<circle id="Bug4_1" fill="none" stroke="#FF0000" cx="159.973" cy="237.883" r="31.264"/>
+<ellipse id="Ant_Bug1" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -3.0356 0.9727)" fill="#FF0000" stroke="#000000" cx="77.629" cy="247.481" rx="16.965" ry="9.591"/>
+<ellipse id="Explodabug_Bug3" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -1.7814 2.2566)" stroke="#000000" cx="182.711" cy="146.073" rx="16.965" ry="9.591"/>
+<ellipse id="Spider_Bug2" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -1.3028 1.8909)" fill="#FFFF00" stroke="#000000" cx="153.042" cy="106.836" rx="16.967" ry="9.593"/>
+<ellipse id="Waterbug_Bug4" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -2.7254 2.265)" fill="#FF00FF" stroke="#000000" cx="182.713" cy="222.622" rx="16.965" ry="9.591"/>
+<ellipse id="Waterbug_Bug5" sodipodi:rx="9.5909996" sodipodi:ry="16.965" sodipodi:cy="340.90302" sodipodi:cx="277.71201" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -4.1687 3.439)" fill="#FF00FF" stroke="#000000" cx="277.715" cy="340.889" rx="16.964" ry="9.591">
+</ellipse>
+<ellipse id="Waterbug_Bug6" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -4.1862 0.5939)" fill="#FF00FF" stroke="#000000" cx="46.229" cy="340.895" rx="16.964" ry="9.591"/>
+<ellipse id="Waterbug_Bug7" transform="matrix(0.9999 -0.0123 0.0123 0.9999 -1.4112 3.2133)" fill="#FF00FF" stroke="#000000" cx="260.745" cy="116.427" rx="16.965" ry="9.591"/>
+</svg>

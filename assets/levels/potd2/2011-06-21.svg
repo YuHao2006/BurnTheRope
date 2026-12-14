@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="320px" height="480px" viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<polyline fill="none" stroke="#000000" points="203.185,129.934 203.185,179.8 160,204.734 116.814,179.8 116.814,129.934 "/>
+<polyline fill="none" stroke="#000000" points="116.814,350.066 116.814,300.2 160,275.268 203.185,300.2 203.185,350.066 "/>
+<line fill="none" stroke="#00FF00" x1="233.729" y1="282.567" x2="160" y2="325.134"/>
+<line fill="none" stroke="#00FF00" x1="233.729" y1="197.433" x2="233.729" y2="282.567"/>
+<line fill="none" stroke="#000000" x1="160" y1="154.867" x2="233.729" y2="197.433"/>
+<line fill="none" stroke="#000000" x1="86.271" y1="197.433" x2="160" y2="154.867"/>
+<line id="Bug4_1" fill="none" stroke="#FF0000" x1="86.271" y1="282.567" x2="86.271" y2="197.433"/>
+<line fill="none" stroke="#000000" x1="160" y1="325.134" x2="86.271" y2="282.567"/>
+<line fill="none" stroke="#000000" x1="43.086" y1="307.5" x2="43.086" y2="172.5"/>
+<line fill="none" stroke="#000000" x1="160" y1="375" x2="43.086" y2="307.5"/>
+<line id="Bug3_1" fill="none" stroke="#FF0000" x1="276.913" y1="307.5" x2="160" y2="375"/>
+<line fill="none" stroke="#FF0000" x1="276.913" y1="172.501" x2="276.913" y2="307.5"/>
+<line id="Bug2_1" fill="none" stroke="#000000" x1="160" y1="105" x2="276.913" y2="172.501"/>
+<line fill="none" stroke="#FF0000" x1="43.086" y1="172.5" x2="160" y2="105"/>
+<line id="Bug1_1" fill="none" stroke="#000000" x1="160" y1="204.734" x2="160" y2="275.268"/>
+<line fill="none" stroke="#000000" x1="43.086" y1="172.5" x2="86.271" y2="197.433"/>
+<line fill="none" stroke="#000000" x1="233.729" y1="197.433" x2="276.913" y2="172.501"/>
+<line fill="none" stroke="#000000" x1="276.913" y1="307.5" x2="233.729" y2="282.567"/>
+<line fill="none" stroke="#FF0000" x1="43.086" y1="307.5" x2="86.271" y2="282.567"/>
+<line fill="none" stroke="#000000" x1="160" y1="105" x2="160" y2="154.867"/>
+<line fill="none" stroke="#000000" x1="160" y1="325.134" x2="160" y2="375"/>
+<ellipse id="Ant_Bug1" fill="#FF0000" stroke="#000000" cx="160" cy="240.001" rx="11.476" ry="20.303"/>
+<ellipse id="Ant_Bug2_1_" fill="#00FF00" stroke="#000000" cx="218.456" cy="138.75" rx="11.477" ry="20.304"/>
+<ellipse id="Spider_Bug3" fill="#FFFF00" stroke="#000000" cx="247.646" cy="325.134" rx="11.476" ry="20.303"/>
+<ellipse id="Spider_Bug4" fill="#FFFF00" stroke="#000000" cx="86.272" cy="235.134" rx="11.476" ry="20.303"/>
+<image display="none" overflow="visible" width="320" height="480" xlink:href="C:\Users\danear\Desktop\Burn The Rope Levels\Dane\Picture 037.png" >
+</image>
+</svg>

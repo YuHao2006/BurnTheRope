@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 14.0.0, SVG Export Plug-In . SVG Version: 6.00 Build 43363)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1"
+	 id="Layer_1" inkscape:version="0.48.0 r9654" sodipodi:docname="107.svg" xmlns:svg="http://www.w3.org/2000/svg" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:cc="http://creativecommons.org/ns#" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="320px" height="480px"
+	 viewBox="0 0 320 480" enable-background="new 0 0 320 480" xml:space="preserve">
+<sodipodi:namedview  id="namedview36" guidetolerance="10" inkscape:cy="240" gridtolerance="10" inkscape:cx="160" showgrid="false" inkscape:zoom="0.54791667" borderopacity="1" objecttolerance="10" bordercolor="#666666" pagecolor="#ffffff" inkscape:pageopacity="0" inkscape:window-width="640" inkscape:window-y="0" inkscape:window-height="480" inkscape:pageshadow="2" inkscape:current-layer="Layer_1" inkscape:window-x="0" inkscape:window-maximized="0">
+	</sodipodi:namedview>
+<path id="path3" fill="none" stroke="#0000FF" d="M151.692,130.269c4.26-38.896-15.29-59.12-38.685-66.738
+	c-2.965,12.134-1.954,33.505-19.481,42.539c-1.565,0.806-3.101,1.482-4.609,2.04c-15.397,5.692-28.153-0.843-43.253-5.139
+	c-1.352,31.414,7.683,51.234,39.234,66.201"/>
+<path id="Bug5_1" fill="none" stroke="#0000FF" d="M84.896,169.172c0.674-24.136,6.876-33.708,20.9-42.068
+	c14.023-8.36,31.956-4.45,45.896,3.165"/>
+<polyline id="Bug1_1" fill="none" stroke="#000000" points="91.952,106.56 86.05,96.288 65.958,87.978 72.016,62.851 96.559,69.606 
+	94.982,90.883 100.765,100.711 "/>
+<polyline id="_x3C_Path_x3E_" fill="none" stroke="#000000" points="231.824,108.433 237.725,98.16 257.816,89.851 251.76,64.724 
+	227.217,71.479 228.541,92.689 222.152,103.327 "/>
+<line id="line8" fill="none" stroke="#000000" x1="104.163" y1="128.108" x2="125.389" y2="164.511"/>
+<line id="line10" fill="none" stroke="#000000" x1="114.096" y1="123.626" x2="134.38" y2="158.757"/>
+<path id="path12" fill="none" stroke="#FF0000" d="M168.308,130.269c-4.26-38.896,15.29-59.12,38.684-66.738
+	c2.967,12.134,1.954,33.505,19.484,42.539c1.563,0.806,3.098,1.482,4.608,2.04c15.397,5.692,28.152-0.843,43.254-5.139
+	c1.35,31.414-7.684,51.234-39.234,66.201c-0.675-24.136-6.877-33.708-20.899-42.068C200.183,118.745,182.25,122.654,168.308,130.269
+	z"/>
+<line id="line14" fill="none" stroke="#000000" x1="218.882" y1="130.162" x2="198.231" y2="165.496"/>
+<line id="line16" fill="none" stroke="#000000" x1="210.215" y1="125.091" x2="189.73" y2="160.284"/>
+<path id="Bug3_1" inkscape:connector-curvature="0" fill="none" stroke="#000000" d="M159.997,349.983
+	c18.911-13.214,33.979-29.292,47.193-48c13.684-17.598,22.786-41.261,27.437-59.059c4.653-17.799,8.513-49.157,8.293-58.651"/>
+<path id="Bug2_1" fill="none" stroke="#000000" d="M77.742,184.139c-0.126,19.384,2.03,40.45,7.962,58.786
+	c5.933,18.338,12.65,36.382,27.372,59.059c12.673,19.521,29.612,35.508,46.921,48.001"/>
+<path id="path20" fill="none" stroke="#000000" d="M159.997,136.542c-19.01,20.125-42.202,36.405-82.255,47.596"/>
+<path id="Bug4_1" fill="none" stroke="#000000" d="M242.919,184.274c-22.955-3.843-65.125-28.315-82.922-47.731"/>
+<polygon id="Bug6_1" fill="none" stroke="#00FF00" points="159.972,175.578 117.625,217.721 159.972,283.624 202.671,217.333 "/>
+<path id="path24" fill="none" stroke="#00FF00" d="M121.561,313.31c16.088-5.359,30.347-19.921,38.436-29.529
+	c9.405,12.237,29.125,27.072,38.832,29.529"/>
+<polyline id="polyline26" fill="none" stroke="#000000" points="206.164,303.81 229.034,343.568 227.137,364.434 255.256,378.271 
+	257.265,346.914 238.183,338.323 212.663,294.276 "/>
+<polyline id="polyline28" fill="none" stroke="#000000" points="116.692,307.3 95.659,343.568 97.557,364.434 69.436,378.271 
+	67.428,346.914 86.51,338.323 110.372,297.727 "/>
+<ellipse id="Ant_Bug1" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 -11.0912 145.5726)" fill="#0000FF" stroke="#000000" cx="66.352" cy="78.264" rx="8.224" ry="14.548"/>
+<ellipse id="Waterbug_Bug5" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 6.6156 253.7794)" fill="#FF00FF" stroke="#000000" cx="128.647" cy="123.622" rx="8.224" ry="14.547"/>
+<ellipse id="Waterbug_Bug6" transform="matrix(-0.0122 -0.9999 0.9999 -0.0122 -46.0775 336.5269)" fill="#FF00FF" stroke="#000000" cx="143.189" cy="191.023" rx="8.224" ry="14.547"/>
+<ellipse id="Ant_Bug2" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 -157.2951 331.1362)" fill="#00FF00" stroke="#000000" cx="84.893" cy="243.253" rx="8.225" ry="14.546"/>
+<ellipse id="Ant_Bug4" transform="matrix(-0.0124 -0.9999 0.9999 -0.0124 42.6174 391.2539)" fill="#FF0000" stroke="#000000" cx="214.523" cy="174.581" rx="8.224" ry="14.547"/>
+<ellipse id="Explodabug_Bug3" transform="matrix(-0.0123 -0.9999 0.9999 -0.0123 46.4144 444.879)" stroke="#000000" cx="242.917" cy="199.517" rx="8.226" ry="14.548"/>
+</svg>
